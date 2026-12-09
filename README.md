@@ -32,12 +32,12 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-11-27 by Central Bank of Liberia (the API currently flags this table as stale) — 2 rates. Updated 2026-12-04.</summary>
+<summary>Table as text: published 2026-12-09 by Central Bank of Liberia — 2 rates. Updated 2026-12-09.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| USD | LRD | buy | 162.9912 |
-| USD | LRD | sell | 165.1176 |
+| USD | LRD | buy | 161.0131 |
+| USD | LRD | sell | 163.0309 |
 
 </details>
 
